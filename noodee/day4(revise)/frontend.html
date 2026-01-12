@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do App</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .todo-container {
+            background: white;
+            width: 400px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .todo-form input,
+        .todo-form select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        .todo-form button {
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .todo-form button:hover {
+            background: #0056b3;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        li {
+            background: #f1f1f1;
+            padding: 10px;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 4px;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        .actions button {
+            margin-left: 5px;
+            padding: 5px 8px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .complete-btn {
+            background: #28a745;
+            color: white;
+        }
+
+        .delete-btn {
+            background: #dc3545;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="todo-container">
+    <h2>To-Do List</h2>
+
+    <!-- Task Input Form -->
+    <form action="http://localhost:3000/addtask" method="post" class="todo-form">
+        <input type="text" name="todotask" placeholder="Enter task..." required>
+
+        <input type="date" name="date">
+
+        <select name="priority">
+            <option value="low">Low Priority</option>
+            <option value="medium">Medium Priority</option>
+            <option value="high">High Priority</option>
+        </select>
+
+        <button type="submit">Add Task</button>
+    </form>
+
+    <!-- Task List -->
+    <ul>
+        <li>
+            <span>Learn Express.js</span>
+            <div class="actions">
+                <button class="complete-btn">✓</button>
+                <button class="delete-btn">✕</button>
+            </div>
+        </li>
+
+        <li>
+            <span class="completed">Connect MongoDB</span>
+            <div class="actions">
+                <button class="complete-btn">✓</button>
+                <button class="delete-btn">✕</button>
+            </div>
+        </li>
+    </ul>
+</div>
+
+</body>
+</html>
