@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multer</title>
+<style>
+    form{
+        gap: 10px;
+    }
+    input{
+        size: 20px;
+    }
+    </style>
+</head>
+<body>
+    <form action="http://localhost:3000/upload" method="post" enctype="multipart/form-data">
+        <input class="fi" type="file" name="file"><br>
+        <input class="te" type="text" name="dos">
+        <button class="sub" type="submit">Upload</button>
+    </form>
+</body>
+</html>
