@@ -15,6 +15,9 @@ app.get("/",(req,res)=>{
 //here "/" is route and the function that is used is requestHandler 
 // app.get(route, requestHandler)
 
+app.get("/message",(req,res)=>{
+    res.json({"message":"hello"})
+})
 
 //===================================running the server==============================
 app.listen(3000, ()=>{

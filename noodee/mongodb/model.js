@@ -8,6 +8,6 @@ const sch=mongoose.Schema({
 }) 
 
 //==================
-const mdl=mongoose.model("anshulJhat",sch)
+const mdl=mongoose.model("user",sch)
 
 export default mdl
